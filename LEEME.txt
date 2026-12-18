@@ -1,0 +1,3 @@
+PERFU 21 - archivos para subir sueltos al repositorio.
+Sube TODOS estos archivos directamente a la raiz del repositorio: index.html, logo-perfu21.webp y perfume-01.jpg hasta perfume-25.jpg.
+No crees ni necesitas una carpeta images. Las fotos estan referenciadas desde la raiz.
